@@ -32,7 +32,7 @@ Do this ___every time you log in your local account___ (or put in a script)
     Enter passphrase for /home/user/.ssh/key_name:
     Identity added: /home/user/.ssh/key_name (/home/user/.ssh/key_name)
 
-Note: Without this you'll not be able to download/upload files.
+Note: Without this you'll not be able to upload files.
 
 If you want to list the keys managed by the agent (optional):
 
