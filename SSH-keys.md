@@ -21,7 +21,7 @@ If you want to list the keys managed by the agent:
 
 or remove all keys from the agent:
 
-    $ ssh-agent -D
+    $ ssh-add -D
 
 ####Add the public key to the Github account:
 
