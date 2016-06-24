@@ -21,7 +21,7 @@ or a folder:
 
     $ git add foldername
 
-or everything inside ___foobar___ directory:
+or everything inside the ___current___ directory:
 
     $ git add .
 
