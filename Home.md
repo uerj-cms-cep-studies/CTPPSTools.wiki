@@ -8,32 +8,37 @@
 
     $ cd /home/user/foobar
 
-Do this ___once___:
+1 Do this ___once___:
 
     $ git init
     $ git remote add origin git@github.com:uerj-cms-cep-studies/CTPPSTools.git
 
-To select a file:
+2 To select a file:
 
     $ git add filename
 
-or a folder:
+3 or a folder:
 
     $ git add foldername
 
-or everything inside ___foobar___ directory:
+4 or everything inside ___foobar___ directory:
 
     $ git add .
 
-and then:
+5 and then:
+
+Note: You'll be asked to enter the ___ssh key passphrase___:
 
     $ git commit -m "some relevant message here"
     $ git push -u origin master
 
-####Downloading the project:
+####Downloading an existing project:
+
+You'll be asked to enter the ___ssh key passphrase___:
 
     $ git clone git@github.com:uerj-cms-cep-studies/CTPPSTools.git
 
+Note: If you want to create new file(s) inside ___CTPPSTools___, it's not necessary to do step 1 above.
 ####Removing files from project's directory:
 
 Go to ___foobar___ directory:
