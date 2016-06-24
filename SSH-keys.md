@@ -1,0 +1,42 @@
+####Generating the keys:
+
+    $ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+    Generating public/private rsa key pair.
+    Enter file in which to save the key (/home/user/.ssh/id_rsa): key_name
+    $ mv key_name* ~/.ssh
+
+####Start the ssh-agent in the background:
+
+    $ eval "$(ssh-agent -s)"
+
+####Allow the key to be managed by the ssh-agent:
+
+    $ ssh-add ~/.ssh/key_name
+    Enter passphrase for /home/user/.ssh/key_name:
+    Identity added: /home/user/.ssh/key_name (/home/user/.ssh/key_name)
+
+If you want to list the keys managed by the agent:
+
+    $ ssh-add -l
+
+or remove all keys from the agent:
+
+    $ ssh-agent -D
+
+####Add the public key to the Github account.
+
+Open the file:
+
+    $ gedit ~/.ssh/key_name.pub
+
+- Copy the content. In the top right corner of any page, click your profile photo, then click Settings;
+
+- In the user settings sidebar, click SSH and GPG keys;
+
+- Click New SSH key;
+
+- Paste and click Add SSH key.
+
+####Delete the public key:
+
+    $ rm ~/.ssh/key_name.pub
