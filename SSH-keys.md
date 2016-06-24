@@ -5,12 +5,11 @@
     Enter file in which to save the key (/home/user/.ssh/id_rsa): key_name
     $ mv key_name* ~/.ssh
 
-####Start the ssh-agent in the background:
-
-    $ eval "$(ssh-agent -s)"
-
 ####Allow the key to be managed by the ssh-agent:
 
+Do this ___evry time you log in your local account___ (or put it in a script)
+
+    $ eval "$(ssh-agent -s)"
     $ ssh-add ~/.ssh/key_name
     Enter passphrase for /home/user/.ssh/key_name:
     Identity added: /home/user/.ssh/key_name (/home/user/.ssh/key_name)
@@ -23,7 +22,7 @@ or remove all keys from the agent:
 
     $ ssh-add -D
 
-Note: If you remove the key from the agent, you will not have the permissions to upload/download files anymore (unless you add the key to the agent again).
+Note: If you remove the key from the agent, you will not have the permissions to upload files anymore (unless you add the key to the agent again).
 
 ####Add the public key to the Github account:
 
