@@ -8,7 +8,7 @@
 
  If you want to upload files/folders from your local ___foobar___ directory
 
-    $ cd /home/user/foobar
+    $ cd /some/path/foobar
 
 1) Do this ___once___:
 
