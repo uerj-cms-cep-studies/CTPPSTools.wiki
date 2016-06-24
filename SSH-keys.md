@@ -23,7 +23,7 @@ Open the public key:
 
     $ rm ~/.ssh/key_name.pub
 
-####Allow the private key to be managed by the ssh-agent:
+####Allow the private key identity to be managed by the ssh-agent:
 
 Do this ___every time you log in your local account___ (or put in a script)
 
@@ -31,6 +31,8 @@ Do this ___every time you log in your local account___ (or put in a script)
     $ ssh-add ~/.ssh/key_name
     Enter passphrase for /home/user/.ssh/key_name:
     Identity added: /home/user/.ssh/key_name (/home/user/.ssh/key_name)
+
+Note: Without this you'll not be able to download/upload files.
 
 If you want to list the keys managed by the agent (optional):
 
