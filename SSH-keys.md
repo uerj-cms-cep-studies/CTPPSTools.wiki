@@ -37,9 +37,3 @@ Note: ___Without this you'll not be able to upload files___.
 If you want to list the keys managed by the agent (optional):
 
     $ ssh-add -l
-
-or remove all keys from the agent (caution!!):
-
-    $ ssh-add -D
-
-Note: If you remove the key from the agent, you will not have the permissions to upload files anymore (unless you add the key to the agent again).
