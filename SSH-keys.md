@@ -23,6 +23,8 @@ or remove all keys from the agent:
 
     $ ssh-add -D
 
+Note: If you remove the key from the agent, you will not have the permissions to upload/download files anymore (unless you add the key to the agent again).
+
 ####Add the public key to the Github account:
 
 Open the public key:
