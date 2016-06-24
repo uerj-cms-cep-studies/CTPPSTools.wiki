@@ -25,7 +25,7 @@ or remove all keys from the agent:
 
 ####Add the public key to the Github account:
 
-Open the file:
+Open the public key:
 
     $ gedit ~/.ssh/key_name.pub
 
