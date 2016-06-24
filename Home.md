@@ -4,7 +4,9 @@
 
 - Log in the github account (___uerj-cms-cep-studies___) and create a new repository (___CTPPSTools___ in this example).
 
-####Uploading files from your local ___foobar___ directory:
+####Uploading files from a local directory:
+
+ If you want to upload files/folders from your local ___foobar___ directory
 
     $ cd /home/user/foobar
 
