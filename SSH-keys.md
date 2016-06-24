@@ -35,7 +35,7 @@ Open the public key:
 
 - Click New SSH key;
 
-- Paste and click Add SSH key.
+- Paste and click ___Add SSH key___.
 
 ####Delete the public key:
 
