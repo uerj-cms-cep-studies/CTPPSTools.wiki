@@ -4,7 +4,7 @@
 
 - Log in the github account (___uerj-cms-cep-studies___) and create a new repository (___CTPPSTools___ in this example).
 
-####Uploading files from your local ___foobar___ directory to the project's directory:
+####Uploading files from your local ___foobar___ directory:
 
     $ cd /home/user/foobar
 
@@ -32,18 +32,23 @@ Note: You'll be asked to enter the ___ssh key passphrase___:
     $ git commit -m "some relevant message here"
     $ git push -u origin master
 
-####Downloading an existing project:
+####Downloading the project:
+
+    $ cd /any/path/you/want/in/your/computer
 
 You'll be asked to enter the ___ssh key passphrase___:
 
     $ git clone git@github.com:uerj-cms-cep-studies/CTPPSTools.git
 
-Note: If you want to create new file(s)/folder(s) inside ___CTPPSTools___, it's not necessary to do step 1 above anymore.
+####Editing files and uploading:
+
+    $ cd CTPPSTools
+
+Edit the files you want (or create new ones), and then do steps 2-3 above.
+
 ####Removing files from project's directory:
 
-Go to ___foobar___ directory:
-
-    $ cd /home/user/foobar
+    $ cd CTPPSTools
 
 To select a file:
 
