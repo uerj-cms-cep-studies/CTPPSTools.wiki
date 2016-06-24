@@ -29,17 +29,12 @@ or everything inside the ___current___ directory:
 
 3) and then:
 
-Note: You'll be asked to enter the ___ssh key passphrase___:
-
     $ git commit -m "some relevant message here"
     $ git push -u origin master
 
 ####Downloading the project:
 
     $ cd /any/path/you/want/in/your/computer
-
-You'll be asked to enter the ___ssh key passphrase___:
-
     $ git clone git@github.com:uerj-cms-cep-studies/CTPPSTools.git
 
 ####Editing files and uploading:
