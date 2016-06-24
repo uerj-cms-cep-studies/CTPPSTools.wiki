@@ -44,7 +44,7 @@ You'll be asked to enter the ___ssh key passphrase___:
 
     $ cd CTPPSTools
 
-Edit the files you want (or create new ones), and then do steps 2-3 above.
+Edit the files/directories you want (or create new ones), and then do steps 2-3 above.
 
 ####Removing files from project's directory:
 
