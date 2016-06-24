@@ -25,7 +25,7 @@ Open the public key:
 
 ####Add the private key identity to the ssh-agent:
 
-___Before start commiting, you'll need to do this when starting a session___ (it's preferable to put in a script to initialize every time you log in):
+___Before start commiting, you'll need to do this once in the current session___ (it's preferable to put in a script to initialize every time you log in a session):
 
     $ eval "$(ssh-agent -s)"
     $ ssh-add ~/.ssh/key_name
