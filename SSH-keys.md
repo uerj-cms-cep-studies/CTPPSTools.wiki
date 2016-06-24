@@ -23,7 +23,7 @@ or remove all keys from the agent:
 
     $ ssh-agent -D
 
-####Add the public key to the Github account.
+####Add the public key to the Github account:
 
 Open the file:
 
