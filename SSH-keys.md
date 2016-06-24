@@ -7,7 +7,7 @@
 
 ####Allow the key to be managed by the ssh-agent:
 
-Do this ___evry time you log in your local account___ (or put it in a script)
+Do this ___every time you log in your local account___ (or put it in a script)
 
     $ eval "$(ssh-agent -s)"
     $ ssh-add ~/.ssh/key_name
