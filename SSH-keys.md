@@ -29,11 +29,11 @@ Open the public key:
 
     $ gedit ~/.ssh/key_name.pub
 
-- Copy the content. In the top right corner of any page, click your profile photo, then click Settings;
+- Copy the content. In the top right corner of any page, click your profile photo, then click ___Settings___;
 
-- In the user settings sidebar, click SSH and GPG keys;
+- In the user settings sidebar, click ___SSH and GPG keys___;
 
-- Click New SSH key;
+- Click ___New SSH key___;
 
 - Paste and click ___Add SSH key___.
 
