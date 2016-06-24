@@ -23,7 +23,7 @@ Open the public key:
 
     $ rm ~/.ssh/key_name.pub
 
-####Allow the key to be managed by the ssh-agent:
+####Allow the private key to be managed by the ssh-agent:
 
 Do this ___every time you log in your local account___ (or put in a script)
 
